@@ -35,6 +35,12 @@ input z
 print z 2 *
 // z acts like any other integer
 ```
+The current scope can be printed entirely for debugging or checking lots of variables at once. This also shows the current line number (zero-indexed, doesn't count whitespace) as well as whether the scope is from a function or not (and therefore the global scope).
+```
+testForDump = 99
+dump
+// Outputs Scope @pc=1: {ints:map[testForDump:99] strings:map[]} func?false
+```
 ## Conditionals
 If statements:
 ```
